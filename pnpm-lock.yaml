@@ -13,7 +13,7 @@ importers:
         version: 2.1.2(gsap@3.15.0)(react@19.3.0)
       '@hono/vercel':
         specifier: 1.0.1
-        version: 1.0.1(hono@4.13.16)
+        version: 1.0.1(hono@4.13.23)
       '@neondatabase/serverless':
         specifier: 1.2.0
         version: 1.2.0
@@ -36,8 +36,8 @@ importers:
         specifier: 3.15.0
         version: 3.15.0
       hono:
-        specifier: 4.13.16
-        version: 4.13.16
+        specifier: 4.13.23
+        version: 4.13.23
       motion:
         specifier: 14.0.0
         version: 14.0.0(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -1118,8 +1118,8 @@ packages:
     resolution: {integrity: sha512-iZyKG96/JwPz1N55vj2Ie2vXbhu440zfUfJvSwEqEbeLluk7NnapfGqa7LH0mOsnDxTF85Mx8/dyR6HfqcbmbQ==}
     engines: {node: '>=20'}
 
-  hono@4.13.16:
-    resolution: {integrity: sha512-AOLOEhvrV+iH92xXCnFr/5+3KjPKcI3xP63XJtX5spAnkznPdHijlIsUTpi7/9EhWqrTCekw5c5zh1K+YsVw7A==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   hookified@1.15.1:
@@ -2158,9 +2158,9 @@ snapshots:
       gsap: 3.15.0
       react: 19.3.0
 
-  '@hono/vercel@1.0.1(hono@4.13.16)':
+  '@hono/vercel@1.0.1(hono@4.13.23)':
     dependencies:
-      hono: 4.13.16
+      hono: 4.13.23
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -2826,7 +2826,7 @@ snapshots:
     dependencies:
       hookified: 1.15.1
 
-  hono@4.13.16: {}
+  hono@4.13.23: {}
 
   hookified@1.15.1: {}
 
